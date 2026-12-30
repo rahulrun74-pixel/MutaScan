@@ -71,4 +71,27 @@ This algorithm aligns two DNA sequences and identifies optimal global similarity
 
 ---
 
-## 📂 Project Structure
+## Run locally
+
+From the repository root, in a fresh Python environment, run
+
+```sh
+python -m pip install -r requirements.txt
+python -m streamlit run app.py
+```
+
+## Check a single substitution
+
+Save each record in its own FASTA file and upload the first as reference and the second as sample.
+
+```text
+>reference
+ATGCCA
+```
+
+```text
+>sample
+ATGCTA
+```
+
+Count from one. The fifth base changes from C to T. Check the alignment and the mutation table against this example before trying longer inputs. Use short sequences for global alignment. A sequence difference alone cannot establish a clinical effect.
